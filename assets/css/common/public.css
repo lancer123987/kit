@@ -43,7 +43,6 @@ html[lang="en-US"]:root {
 html,
 body {
     width: 100%;
-    -webkit-overflow-scrolling: touch;
     overflow-x: hidden;
 }
 
